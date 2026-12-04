@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Lato", sans-serif;
+}
+ul li {
+  list-style: none;
+}
+a:hover,
+a:focus {
+  outline: none;
+}
+h3 {
+  text-align: center;
+  color: #068795;
+  font-weight: bold;
+  font-size: 30px;
+  text-transform: uppercase;
+  margin: 0 0 50px 0;
+  position: relative;
+  padding: 0 0 5px 0;
+}
+h3::before {
+   position: absolute;
+  content: "";
+  background: rgba(255, 255, 255, 0.1);
+  bottom: -4px;
+  width: 25%;
+  height: 1px;
+  left: 50%;
+  transform:translate(-50%);
+ 
+}
+.back {
+  padding: 50px 0 50px 0;
+}
+.color-1 {
+  background: #353535;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.menu li {
+  padding: 0 20px;
+}
+.menu a {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 17px;
+  font-weight: 400;
+  padding: 15px 25px;
+  position: relative;
+  display: block;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.effect-1{
+    position: relative;
+}
+.effect-1 a::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  content: "";
+  -webkit-transition:0.3s;
+  -moz-transition: 0.3s;
+  transition: 0.3s;
+}
+.effect-1 a::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  content: "";
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  transition:0.3s;
+}
+.effect-1 a:hover::before {
+  top: 100%;
+  opacity: 1;
+}
+.effect-1 a:hover::after {
+  height: 100%;
+}
